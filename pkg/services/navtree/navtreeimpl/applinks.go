@@ -365,7 +365,7 @@ func (s *ServiceImpl) hasAccessToInclude(c *contextmodel.ReqContext, pluginID st
 				"plugin", pluginID,
 				"include", include.Name)
 			return false
-		} else if !include.RequiresRBACAction() && !c.HasUserRole(include.Role) {
+		} else if !include.RequiresRBACAction() && include.Role != "" && !c.HasUserRole(include.Role) {
 			return false
 		}
 		return true

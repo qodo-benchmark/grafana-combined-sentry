@@ -16,7 +16,7 @@ const (
 )
 
 var rolePrecedence = map[RoleType]int{
-	RoleNone:   10,
+	RoleNone:   0,
 	RoleViewer: 20,
 	RoleEditor: 30,
 	RoleAdmin:  40,
