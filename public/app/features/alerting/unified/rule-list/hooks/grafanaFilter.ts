@@ -95,6 +95,7 @@ export function getGrafanaFilter(filterState: Partial<RulesFilter>) {
     searchGroupName: groupFilterConfig.groupName ? undefined : normalizedFilterState.groupName,
     datasources: ruleFilterConfig.dataSourceNames ? undefined : datasourceUids,
     ruleMatchers: ruleMatchersBackendFilter,
+    plugins: ruleFilterConfig.plugins ? undefined : normalizedFilterState.plugins,
   };
 
   return {
